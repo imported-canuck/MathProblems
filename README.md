@@ -33,3 +33,5 @@ $$
 $$  
 ### [10. Coupon Collector](Problems/Q10.md)
 Each box of some product contains 1 random coupon. If there are $m$ different types of coupons, what is the expected number of boxes that need to be opened before you collect one of each coupon? 
+### [11. Drunk Passenger](Problems/Q11.md)
+On a plane with 100 seats, the first person picks a random seat, and every subsequent person sits in their seat, unless it is taken, in which case they take a random seat. What are the odds the last person gets his own seat?
